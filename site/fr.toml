@@ -101,10 +101,10 @@ text = "Une première initiation à la programmation, où les jeunes enfants cr�
 anchor = "scratchjr"
 
 [modules.blockly]
-name = "Blockly Games"
+name = "Jeux Blockly"
 age = "De 6 à 12 ans"
 text = "Une suite d'énigmes progressives conçues par Google, qui enseignent pas à pas les principes de la programmation, sans connexion à Internet."
-anchor = "blockly-games"
+anchor = "jeux-blockly"
 
 [modules.tuxtype]
 name = "Tux Typing"
@@ -265,7 +265,7 @@ mastodon_text = "@kidux@fosstodon.org"
 rights = "© 2026"
 licence = "Kidux est un logiciel libre, publié sous la licence publique générale GNU, version 3 ou ultérieure."
 visits = "Les visites sont aussi comptées avec GoatCounter, sans cookies de suivi."
-others = "GCompris, ScratchJr, Blockly Games, Tux Typing, Scratch, TurboWarp, wwwBASIC, CodeCombat, Expedition Code, Wikipédia, Kig, Kalzium, Step et les simulations PhET appartiennent à leurs auteurs respectifs et gardent leurs licences d'origine. Kidux est construit sur Debian et n'est affilié à aucun d'eux."
+others = "GCompris, ScratchJr, Jeux Blockly, Tux Typing, Scratch, TurboWarp, wwwBASIC, CodeCombat, Expedition Code, Wikipédia, Kig, Kalzium, Step et les simulations PhET appartiennent à leurs auteurs respectifs et gardent leurs licences d'origine. Kidux est construit sur Debian et n'est affilié à aucun d'eux."
 family = "De la famille Kidux :"
 kydux = "Kydux, apprendre Python avec de la magie"
 
